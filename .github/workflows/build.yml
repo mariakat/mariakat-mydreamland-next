@@ -1,0 +1,46 @@
+# Builds the site on every push to main and commits the .next output.
+# The cPanel server can't run `next build` (old GLIBC, thread limits), so it
+# deploys the committed .next with `git pull` + restart.
+name: Build .next
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - ".next/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-next
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build
+        run: npx next build --webpack
+
+      - name: Commit .next if it changed
+        run: |
+          git add -A .next
+          if git diff --cached --quiet; then
+            echo "Build output unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build .next for ${GITHUB_SHA::7} [skip ci]"
+          git push
