@@ -1,4 +1,4 @@
-// File: /home/user/mariakat-mydreamland-next/app/(site)/[slug]/page.tsx
+// File: /home/runner/work/mariakat-mydreamland-next/mariakat-mydreamland-next/app/(site)/[slug]/page.tsx
 import * as entry from '../../../../../app/(site)/[slug]/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

@@ -105,7 +105,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "/home/user/mariakat-mydreamland-next",
+    "outputFileTracingRoot": "/home/runner/work/mariakat-mydreamland-next/mariakat-mydreamland-next",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -320,14 +320,14 @@
     "htmlLimitedBots": "[\\w-]+-Google|Google-[\\w-]+|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
-    "repoRoot": "/home/user/mariakat-mydreamland-next",
+    "repoRoot": "/home/runner/work/mariakat-mydreamland-next/mariakat-mydreamland-next",
     "turbopack": {
-      "root": "/home/user/mariakat-mydreamland-next"
+      "root": "/home/runner/work/mariakat-mydreamland-next/mariakat-mydreamland-next"
     },
     "distDirRoot": ".next",
     "supportsImmutableAssets": false
   },
-  "appDir": "/home/user/mariakat-mydreamland-next",
+  "appDir": "/home/runner/work/mariakat-mydreamland-next/mariakat-mydreamland-next",
   "relativeAppDir": "",
   "files": [
     ".next/package.json",
