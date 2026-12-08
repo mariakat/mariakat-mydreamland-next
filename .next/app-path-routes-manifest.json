@@ -3,9 +3,10 @@
   "/_global-error/page": "/_global-error",
   "/api/unlock/route": "/api/unlock",
   "/favicon.ico/route": "/favicon.ico",
+  "/(site)/[slug]/page": "/[slug]",
   "/(site)/arthra/page": "/arthra",
   "/(site)/kategoria/[slug]/page": "/kategoria/[slug]",
   "/(site)/arthra/[slug]/page": "/arthra/[slug]",
-  "/coming-soon/page": "/coming-soon",
-  "/(site)/page": "/"
+  "/(site)/page": "/",
+  "/coming-soon/page": "/coming-soon"
 }
