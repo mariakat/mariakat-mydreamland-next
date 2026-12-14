@@ -111,9 +111,9 @@ export default async function ComingSoon({
           <div className="flex aspect-[420/460] w-full items-end justify-center overflow-hidden rounded-t-[210px] rounded-b-[28px] bg-blush">
             <Image
               src="/images/mascot.png"
-              alt="Εικονογράφηση: κορίτσι με γυαλιά, laptop, σημειωματάριο και παγωμένο καφέ"
-              width={547}
-              height={462}
+              alt="Εικονογράφηση: κορίτσι με πράσινα γυαλιά που γράφει στο σημειωματάριο My Dreamland, με laptop, ζεστό καφέ και βιβλία"
+              width={800}
+              height={851}
               priority
               className="h-auto w-[92%]"
             />

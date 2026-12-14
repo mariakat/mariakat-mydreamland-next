@@ -22,8 +22,8 @@ export function AuthorAvatar({
         <Image
           src="/images/mascot.png"
           alt=""
-          width={547}
-          height={462}
+          width={800}
+          height={851}
           className="h-auto w-[150%] max-w-none translate-y-[6%]"
         />
       )}

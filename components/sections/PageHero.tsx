@@ -14,7 +14,7 @@ export function PageHero({ block }: { block: Hero }) {
   const src = uploaded ?? "/images/mascot.png";
   const alt = uploaded
     ? block.image?.alternativeText || ""
-    : "Εικονογράφηση: κορίτσι με γυαλιά, laptop, σημειωματάριο και παγωμένο καφέ";
+    : "Εικονογράφηση: κορίτσι με πράσινα γυαλιά που γράφει στο σημειωματάριο My Dreamland, με laptop, ζεστό καφέ και βιβλία";
 
   return (
     <section
