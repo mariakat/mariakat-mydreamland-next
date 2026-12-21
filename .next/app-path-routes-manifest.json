@@ -4,8 +4,8 @@
   "/api/unlock/route": "/api/unlock",
   "/favicon.ico/route": "/favicon.ico",
   "/(site)/[slug]/page": "/[slug]",
-  "/(site)/arthra/[slug]/page": "/arthra/[slug]",
   "/(site)/arthra/page": "/arthra",
+  "/(site)/arthra/[slug]/page": "/arthra/[slug]",
   "/(site)/kategoria/[slug]/page": "/kategoria/[slug]",
   "/(site)/page": "/",
   "/coming-soon/page": "/coming-soon"
