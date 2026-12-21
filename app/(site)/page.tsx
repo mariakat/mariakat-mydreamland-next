@@ -59,19 +59,19 @@ function Hero() {
     <section className={`${container} flex flex-col-reverse items-center gap-12 pb-10 pt-8 lg:flex-row lg:justify-between lg:gap-16 lg:pt-16`}>
       <div className="flex w-full max-w-[640px] flex-col gap-[22px]">
         <div>
-          <Pill>✦ Καλημέρα, Dreamer</Pill>
+          <Pill>✦ Καλως Ήρθες στο Ιστολόγιό μου, Dreamer</Pill>
         </div>
         <h1 className="m-0 font-serif text-[44px] font-bold leading-[1.08] text-burgundy sm:text-6xl lg:text-[68px]">
-          Ιστορίες για ταινίες, βιβλία και{" "}
+          My Dreamland{" "}
           <span className="border-b-[5px] border-rose">όνειρα</span>
         </h1>
         <p className="m-0 text-xl italic leading-normal sm:text-2xl">
-          ό,τι ονειρευόμαστε, είμαστε — ένα ζεστό σημείο για αργά πρωινά και
-          καλές κουβέντες.
+          ό,τι ονειρευόμαστε, είμαστε ,<br/>
+        ας ονειρευτούμε...μπορούμε!
         </p>
         <div className="flex flex-wrap gap-3.5">
           <a href="#prosfata" className={primaryButton}>
-            Διάβασε τα νέα
+            Διάβασε
           </a>
           <Link href="/sxetika" className={secondaryButton}>
             Γνώρισέ με
