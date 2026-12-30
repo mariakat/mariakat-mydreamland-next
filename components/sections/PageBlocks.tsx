@@ -1,6 +1,7 @@
 import { Block } from "@/components/blocks/ArticleContent";
 import type { PageBlock } from "@/lib/strapi";
 import { PageCardGrid } from "./PageCardGrid";
+import { PageCurrently } from "./PageCurrently";
 import { PageCta } from "./PageCta";
 import { PageHero } from "./PageHero";
 import { PageStory } from "./PageStory";
@@ -20,6 +21,8 @@ export function PageBlocks({ blocks }: { blocks: PageBlock[] }) {
             return <PageStory key={key} block={block} />;
           case "sections.card-grid":
             return <PageCardGrid key={key} block={block} />;
+          case "sections.currently-widget":
+            return <PageCurrently key={key} block={block} />;
           case "sections.cta":
             return <PageCta key={key} block={block} />;
           default:
