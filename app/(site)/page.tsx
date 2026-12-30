@@ -3,6 +3,7 @@ import Link from "next/link";
 import { unstable_rethrow } from "next/navigation";
 import { ArticleCard } from "@/components/ArticleCard";
 import { AuthorAvatar } from "@/components/AuthorAvatar";
+import { CurrentlyWidget } from "@/components/CurrentlyWidget";
 import { FeaturedArticle } from "@/components/FeaturedArticle";
 import { InstagramSection } from "@/components/InstagramSection";
 import { ArrowRightIcon, InstagramIcon } from "@/components/icons";
@@ -114,6 +115,8 @@ function Sidebar({ settings }: { settings: SiteSettings }) {
           Γνώρισέ με
         </Link>
       </div>
+
+      <CurrentlyWidget />
 
       <nav aria-label="Κατηγορίες" className="flex flex-col gap-1">
         <div className={`${sidebarHeading} mb-1.5`}>ΚΑΤΗΓΟΡΙΕΣ</div>

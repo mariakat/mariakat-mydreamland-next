@@ -242,6 +242,42 @@ export const getSiteSettings = cache(async (): Promise<SiteSettings> => {
   }
 });
 
+// ── "Αυτή τη στιγμή" widget (single type) ──────────────────────────────
+// What she is reading, watching, listening to, writing… right now. Shown on
+// the home page and, as a section, on pages. Never fails the page: an empty
+// list just hides the widget.
+
+export type CurrentlyKind =
+  | "reading"
+  | "watching"
+  | "listening"
+  | "writing"
+  | "playing";
+
+export type CurrentlyItem = {
+  id: number;
+  kind: CurrentlyKind;
+  title: string;
+};
+
+export const getCurrently = cache(async (): Promise<CurrentlyItem[]> => {
+  try {
+    const params = new URLSearchParams();
+    params.set("populate[0]", "items");
+    const res = await strapiGet<{ data: { items?: CurrentlyItem[] | null } | null }>(
+      "currently",
+      params,
+    );
+    return (res.data?.items ?? []).filter((item) => item.title?.trim());
+  } catch (error) {
+    unstable_rethrow(error);
+    if (!(error instanceof StrapiNotFoundError)) {
+      console.error("[currently] could not load the widget:", error);
+    }
+    return [];
+  }
+});
+
 // ── Pages ("Σελίδα" collection type) ───────────────────────────────────
 // Fixed pages (Σχετικά, …) built in the CMS from sections. Which design a
 // page gets comes from its `blocks`: each section is a ready-made layout.
@@ -285,6 +321,11 @@ export type PageBlock =
       kicker: string | null;
       title: string | null;
       cards: PageCard[] | null;
+    }
+  | {
+      __component: "sections.currently-widget";
+      id: number;
+      title: string | null;
     }
   | {
       __component: "sections.cta";
@@ -338,6 +379,7 @@ export const getPageBySlug = cache(async (slug: string): Promise<Page | null> =>
     "blocks.divider",
     "sections.story",
     "sections.cta",
+    "sections.currently-widget",
   ]) {
     params.set(`populate[blocks][on][${c}]`, "true");
   }
